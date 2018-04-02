@@ -9,6 +9,14 @@ Decrypted again using the key's inverse:
 
 ***
 
+Example of ineffective image to encrypt: could be fixed with cipher block chaining or by permuting initial image
+![](https://github.com/dqlynch/image_encrypt/blob/master/nike.jpg)
+
+Encrypted:
+![](https://github.com/dqlynch/image_encrypt/blob/master/nike_enc.png)
+
+***
+
 Encryption using different key sizes:
 Key size = 1x1:
 ![](https://github.com/dqlynch/image_encrypt/blob/master/key_size_tests/enc1.png)
